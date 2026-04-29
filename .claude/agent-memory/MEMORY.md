@@ -1,0 +1,3 @@
+- [Project Framework](project_framework.md) — IntelliJ Platform Plugin 框架和版本信息
+- [Project Status](project_status.md) — 当前开发进度：已完成的顶部标签栏、待开发的功能
+- [Conversation Context](conversation_context.md) — 对话决策记录和颜色方案
